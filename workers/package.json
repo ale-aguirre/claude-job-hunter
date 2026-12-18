@@ -23,7 +23,7 @@
     "@opentelemetry/sdk-trace-node": "^2.10.0",
     "@opentelemetry/semantic-conventions": "^1.43.0",
     "better-sqlite3": "^12.6.2",
-    "chrome-cookies-secure": "^3.0.1",
+    "chrome-cookies-secure": "^4.0.0",
     "dotenv": "^17.3.1",
     "googleapis": "^171.4.0",
     "imapflow": "^1.7.6",
@@ -36,6 +36,6 @@
     "rebrowser-patches": "^1.0.19"
   },
   "devDependencies": {
-    "promptfoo": "^0.120.19"
+    "promptfoo": "^0.128.0"
   }
 }
