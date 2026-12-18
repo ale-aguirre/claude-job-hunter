@@ -36,6 +36,6 @@
     "rebrowser-patches": "^1.0.19"
   },
   "devDependencies": {
-    "promptfoo": "^0.120.19"
+    "promptfoo": "^0.128.0"
   }
 }
